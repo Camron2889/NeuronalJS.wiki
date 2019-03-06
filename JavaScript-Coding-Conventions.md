@@ -17,11 +17,13 @@ this.namespaceName = this.namespaceName || {};
     
     //constructor
     const ClassName = function() {
+
         //public non-static
-        this.propertyName = "value";
         this.methodName = function() { 
           //It's rarely necessary for a method to be non-static.
         };
+
+        this.propertyName = "value";
     };
 
     const proto = ClassName.prototype;
@@ -34,11 +36,11 @@ this.namespaceName = this.namespaceName || {};
     proto.propertyName = "value";
 
     //private
-    const _privateMethodName = function() {
+    const _methodName = function() {
 
     };
 
-    const _privatePropertyName = "value";
+    const _propertyName = "value";
 
     //attach class to namespace
     namespaceName.ClassName = ClassName;
