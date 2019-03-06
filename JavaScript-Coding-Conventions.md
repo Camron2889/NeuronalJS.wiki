@@ -20,6 +20,7 @@ this.namespaceName = this.namespaceName || {};
     const ClassName = function() {
 
         //public non-static
+
         this.methodName = function() { 
           //It's rarely necessary for a method to be non-static.
         };
@@ -30,6 +31,7 @@ this.namespaceName = this.namespaceName || {};
     const proto = ClassName.prototype;
 
     //public static
+
     proto.methodName = function() {
         
     };
@@ -37,6 +39,7 @@ this.namespaceName = this.namespaceName || {};
     proto.propertyName = "value";
 
     //private
+
     const _methodName = function() {
 
     };
