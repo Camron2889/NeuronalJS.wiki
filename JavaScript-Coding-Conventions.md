@@ -7,6 +7,7 @@ _Work in progress..._
 ## Classes
 ECMAScript 6 classes won't be used. The `class` keyword is syntactic sugar and doesn't change how JavaScript works internally, but obscures it. For this reason, constructor functions will be used instead.
 
+### Template
 ```javascript
 //namespace
 this.namespaceName = this.namespaceName || {};
