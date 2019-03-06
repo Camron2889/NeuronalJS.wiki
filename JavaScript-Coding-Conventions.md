@@ -19,8 +19,8 @@ this.namespaceName = this.namespaceName || {};
     const ClassName = function() {
         //public non-static
         this.propertyName = "value";
-        this.methodName = function() { //It's rarely necessary for a method to be non-static.
-
+        this.methodName = function() { 
+          //It's rarely necessary for a method to be non-static.
         };
     };
 
