@@ -38,7 +38,7 @@ this.namespaceName = this.namespaceName || {};
 
     proto.propertyName = "value";
 
-    //private
+    //private static
 
     const _methodName = function() {
 
