@@ -6,6 +6,7 @@ NeuronalJS is a JavaScript(ES6) library all about neuroscience, geared toward th
 ### Vector3
 ``neuronal.Vector3`` is a utility class for storing XYZ coordinates and has built-in vector operations.
 ### LinkedList
+``neuronal.LinkedList`` is a utility class that implements a linked list queue.
 ### FhnMatrix
 ### FhnGraph
 ### LineChart
