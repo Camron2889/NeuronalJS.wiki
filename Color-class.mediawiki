@@ -2,7 +2,6 @@ A utility class for easy handling of color information.
 
 Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 
-
 ===Methods===
 {| class="wikitable"
 !
