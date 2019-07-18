@@ -2,35 +2,44 @@ A utility class for easy handling of color information.
 
 Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 
+===Constructor===
+{| class="wikitable"
+!
+!Description
+|-
+|'''neuronal.Color''' ( &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''r'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''g'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''b'', &#91[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''a'' &#93; &#93; &#93; &#93; )
+|
+|}
+
 ===Methods===
 {| class="wikitable"
 !
 !Returns
 !Description
 |-
-|'''set''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''r'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''g'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''b'', &#91; [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''a'' &#93; )
+|''color''.'''set''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''r'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''g'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''b'', &#91; [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''a'' &#93; )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
 |Sets the [[Color class|Color]] instance's RGBA values. ''r'', ''g'', ''b'', and ''a'' are between 0 and 1. ''a'' defaults to 1.
 |-
-|'''clone''' ( )
+|''color''.'''clone''' ( )
 | [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Color] ''copy''
 |Creates a clone of the [[Color class| Color]] instance.
 |-
-|'''fromHsl''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''h'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''s'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''l'' )
+|''color''.'''fromHsl''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''h'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''s'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''l'' )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
 | Takes HSL color values (between 0 and 1) and applies them to the instance of [[Color class|Color]] that's calling the function.
 |-
-|'''getHsl''' ( )
+|''color''.'''getHsl''' ( )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] <br /> <code>{h, s, l}</code>
-|Converts the [[Color class|Color]] instance's RGB values to [https://en.wikipedia.org/wiki/HSL_and_HSV HSL] and returns an object with those values (between 0 and 1).
+|Converts a [[Color class|Color]] instance's RGB values to [https://en.wikipedia.org/wiki/HSL_and_HSV HSL] and returns an object with those values (between 0 and 1).
 |-
-|'''toHex''' ( )
+|''color''.'''toHex''' ( )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String String] ''hexCode''
-|Converts the [[Color class|Color]] instance's RGB (ignoring A) values to a hex color code string.
+|Converts a [[Color class|Color]] instance's RGB (ignoring A) values to a hex color code string.
 |-
-|'''toRgbaString''' ( )
+|''color''.'''toRgbaString''' ( )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String String] ''rgba''
-|Formats the [[Color class|Color]] instance's RGBA values into a CSS-compatible string.
+|Formats a [[Color class|Color]] instance's RGBA values into a CSS-compatible string.
 |}
 
 ===Properties===
@@ -40,19 +49,19 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 !Type
 !Description
 |-
-|'''r'''
+|''color''.'''r'''
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
 |Red component (between 0 and 1).
 |-
-|'''g'''
+|''color''.'''g'''
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
 |Green component (between 0 and 1).
 |-
-|'''b'''
+|''color''.'''b'''
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
 |Blue component (between 0 and 1).
 |-
-|'''a'''
+|''color''.'''a'''
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
 |Alpha component (between 0 and 1).
 |}
