@@ -21,12 +21,12 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/vector3.js vector3
 |-
 |''vector3''.'''set''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''x'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''y'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''z'' )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
-|Sets ''color''&apos;s RGBA values. ''r'', ''g'', ''b'', and ''a'' are between 0 and 1. ''a'' defaults to 1.
+|Sets ''vector3''&apos;s '''x''', '''y''', and '''z''' values.
 
 |-
-|''color''.'''clone''' ( )
-| [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Color] ''copy''
-|Clones ''color''.
+|''vector3''.'''clone''' ( )
+| [[Vector3 class| Vector3]] ''copy''
+|Clones ''vector3''.
 
 |-
 |''color''.'''fromHsl''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''h'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''s'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''l'' )
