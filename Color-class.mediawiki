@@ -8,7 +8,7 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 !Returns
 !Description
 |-
-|'''set''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''r'', {{Number}} ''g'', {{Number}} ''b'', &#91; {{Number}} ''a'' &#93; )
+|'''set''' ( {{Number}} ''r'', {{Number}} ''g'', {{Number}} ''b'', &#91; {{Number}} ''a'' &#93; )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
 |Sets the [[Color class|Color]] instance's RGBA values. ''a'' defaults to 1.
 |-
