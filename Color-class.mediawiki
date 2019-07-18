@@ -24,7 +24,7 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] <br /> <code>{h, s, l}</code>
 |Returns an object holding the [[Color class|Color]] instance's HSL values (between 0 and 1).
 |-
-|
-|
-|
+|'''toHex''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String String] ''hexCode''
+|Converts the [[Color class|Color]] instance's RGB values into a hex code.
 |}
