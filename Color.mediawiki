@@ -1,0 +1,18 @@
+Facilitates easy handling of color information.
+
+Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
+
+===Methods===
+{| class="wikitable"
+!Method
+!Returns
+!Description
+|-
+|'''fromHsl''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] <code>h</code>, [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] <code>s</code>, [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] <code>l</code> )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
+| Takes HSL color values (between 0 and 1) and applies them to the instance of <code>Color</code> that's calling the function.
+|-
+|'''toHsl''' ()
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] <code>{ h, s, l }</code>
+|Returns an object holding the <code>Color</code> instance's HSL values (between 0 and 1).
+|}
