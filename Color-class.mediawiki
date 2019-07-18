@@ -22,7 +22,7 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 |Sets ''color''&apos;s RGBA values. ''r'', ''g'', ''b'', and ''a'' are between 0 and 1. ''a'' defaults to 1.
 |-
 |''color''.'''clone''' ( )
-| [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Color] ''copy''
+|[[Color class|Color]] ''copy''
 |Clones ''color''.
 |-
 |''color''.'''fromHsl''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''h'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''s'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''l'' )
