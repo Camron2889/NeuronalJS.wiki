@@ -26,5 +26,9 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 |-
 |'''toHex''' ( )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String String] ''hexCode''
-|Converts the [[Color class|Color]] instance's RGB values to a hex color code string.
+|Converts the [[Color class|Color]] instance's RGB (ignoring A) values to a hex color code string.
+|-
+|'''toRgbaString''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String String] ''rgba''
+|Formats the [[Color class|Color]] instance's RGBA values into a CSS-compatible string.
 |}
