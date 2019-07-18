@@ -14,7 +14,7 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 |-
 |'''clone''' ( )
 | [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Color] ''copy''
-|Returns a copy.
+|Creates a clone of the [[Color class| Color]] instance.
 |-
 |'''fromHsl''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''h'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''s'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''l'' )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
@@ -22,9 +22,9 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 |-
 |'''getHsl''' ( )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] <br /> <code>{h, s, l}</code>
-|Returns an object holding the [[Color class|Color]] instance's HSL values (between 0 and 1).
+|Converts the [[Color class|Color]] instance's RGB values to [https://en.wikipedia.org/wiki/HSL_and_HSV HSL] and returns an object with those values (between 0 and 1).
 |-
 |'''toHex''' ( )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String String] ''hexCode''
-|Converts the [[Color class|Color]] instance's RGB values into a hex code.
+|Converts the [[Color class|Color]] instance's RGB values to a hex color code string.
 |}
