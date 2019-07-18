@@ -1,4 +1,4 @@
-Facilitates easy handling of color information.
+A utility class for easy handling of color information.
 
 Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 
@@ -8,15 +8,23 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 !Returns
 !Description
 |-
-|'''set''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] <code>r</code>, [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] <code>g</code>, [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] <code>b</code>, &#91; [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] <code>a</code> &#93; )
+|'''set''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''r'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''g'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''b'', &#91; [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''a'' &#93; )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
-|Sets the <code>Color</code> instance's RGBA values. <code>a</code> defaults to 1.
+|Sets the [[Color class|Color]] instance's RGBA values. ''a'' defaults to 1.
 |-
-|'''fromHsl''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] <code>h</code>, [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] <code>s</code>, [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] <code>l</code> )
+|'''clone''' ( )
+| [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Color] ''copy''
+|Returns a copy.
+|-
+|'''fromHsl''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''h'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''s'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''l'' )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
-| Takes HSL color values (between 0 and 1) and applies them to the instance of <code>Color</code> that's calling the function.
+| Takes HSL color values (between 0 and 1) and applies them to the instance of [[Color class|Color]] that's calling the function.
 |-
 |'''getHsl''' ( )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] <br /> <code>{h, s, l}</code>
-|Returns an object holding the <code>Color</code> instance's HSL values (between 0 and 1).
+|Returns an object holding the [[Color class|Color]] instance's HSL values (between 0 and 1).
+|-
+|
+|
+|
 |}
