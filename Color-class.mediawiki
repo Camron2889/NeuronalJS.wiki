@@ -32,3 +32,27 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String String] ''rgba''
 |Formats the [[Color class|Color]] instance's RGBA values into a CSS-compatible string.
 |}
+
+===Properties===
+
+{| class="wikitable"
+!
+!Type
+!Description
+|-
+|'''r'''
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
+|Red component (between 0 and 1).
+|-
+|'''g'''
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
+|Green component (between 0 and 1).
+|-
+|'''b'''
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
+|Blue component (between 0 and 1).
+|-
+|'''a'''
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
+|Alpha component (between 0 and 1).
+|}
