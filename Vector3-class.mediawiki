@@ -29,26 +29,29 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/vector3.js vector3
 |Clones ''vector3''.
 
 |-
-|''color''.'''fromHsl''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''h'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''s'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''l'' )
-|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
-| Takes [https://en.wikipedia.org/wiki/HSL_and_HSV HSL] color values (between 0 and 1) and applies them to ''color''.
+|''vector3''.'''rotate''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''x'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''y'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''z'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Rotates ''vector3'' by ''z'' radians along the Z axis, ''y'' radians along the Y axis, then ''x'' radians along the X axis.
 
 |-
-|''color''.'''getHsl''' ( )
-|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] <br /> <code>{h, s, l}</code>
-|Converts ''color''&apos;s RGB values to [https://en.wikipedia.org/wiki/HSL_and_HSV HSL] and returns an object with those values (between 0 and 1).
+|''vector3''.'''rotateZ''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''t'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Rotates ''vector3'' by ''t'' radians along the Z axis.
 
 |-
-|''color''.'''toHex''' ( )
-|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String String] ''hexCode''
-|Converts ''color''&apos;s RGB (ignoring A) values to a hex color code string.
+|''vector3''.'''rotateY''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''t'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Rotates ''vector3'' by ''t'' radians along the Y axis.
 
 |-
-|''color''.'''toRgbaString''' ( )
-|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String String] ''rgba''
-|Formats ''color''&apos;s RGBA values into a CSS-compatible string.
+|''vector3''.'''rotateZ''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''t'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Rotates ''vector3'' by ''t'' radians along the Z axis.
 
-|}
+|-
+|''vector3''.'''add''' ( [[Vector3 class| Vector3]] ''otherV3'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Adds ''otherV3'' to ''vector3''.
 
 ===Properties===
 
