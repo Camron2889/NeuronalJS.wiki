@@ -1,5 +1,4 @@
-(In progress)
-DESCRIPTION
+A utility class for storing XYZ coordinates with built-in vector operations.
 
 Source: [https://github.com/Camron2889/NeuronalJS/blob/master/vector3.js vector3.js]
 
