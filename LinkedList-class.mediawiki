@@ -1,0 +1,101 @@
+A utility class that implements a linked list queue.
+
+Source: [https://github.com/Camron2889/NeuronalJS/blob/master/linkedlist.js linkedlist.js]
+
+===Constructor===
+{| class="wikitable"
+!
+!Description
+|-
+|'''neuronal.Vector3''' ( &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''x'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''y'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''z''&#93; &#93; &#93; )
+|Defaults: ''x''=0, ''y''=0, ''z''=0
+|}
+
+===Methods===
+{| class="wikitable"
+!
+!Returns
+!Description
+
+|-
+|''vector3''.'''set''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''x'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''y'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''z'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
+|Sets ''vector3''&apos;s '''x''', '''y''', and '''z''' values.
+
+|-
+|''vector3''.'''clone''' ( )
+| [[Vector3 class| Vector3]] ''copy''
+|Clones ''vector3''.
+
+|-
+|''vector3''.'''rotate''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''x'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''y'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''z'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Rotates ''vector3'' by ''z'' radians along the Z axis, ''y'' radians along the Y axis, then ''x'' radians along the X axis.
+
+|-
+|''vector3''.'''rotateZ''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''t'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Rotates ''vector3'' by ''t'' radians along the Z axis.
+
+|-
+|''vector3''.'''rotateY''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''t'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Rotates ''vector3'' by ''t'' radians along the Y axis.
+
+|-
+|''vector3''.'''rotateZ''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''t'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Rotates ''vector3'' by ''t'' radians along the Z axis.
+
+|-
+|''vector3''.'''add''' ( [[Vector3 class| Vector3]] ''otherV3'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Adds ''otherV3'' to ''vector3''.
+
+|-
+|''vector3''.'''subtract''' ( [[Vector3 class| Vector3]] ''otherV3'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Subtracts ''otherV3'' from ''vector3''.
+
+|-
+|''vector3''.'''scale''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''s'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Scales/multiplies ''vector3'' by ''s''.
+
+|-
+|''vector3''.'''normalize''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Scales ''vector3'' to have a magnitude of 1.
+
+|-
+|''vector3''.'''getMagnitude''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''magnitude''
+| Returns the magnitude (distance from origin) of ''vector3''.
+
+|-
+|''vector3''.'''getUnitVector''' ( )
+|[[Vector3 class| Vector3]] ''magnitude''
+| Returns a normalized copy of ''vector3''.
+
+|}
+
+===Properties===
+
+{| class="wikitable"
+!
+!Type
+!Description
+|-
+|''vector3''.'''x'''
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
+| X component.
+|-
+|''vector3''.'''y'''
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
+| Y component.
+|-
+|''vector3''.'''z'''
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
+| Z component.
+
+|}
