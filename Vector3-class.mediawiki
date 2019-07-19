@@ -53,6 +53,8 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/vector3.js vector3
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
 | Adds ''otherV3'' to ''vector3''.
 
+|}
+
 ===Properties===
 
 {| class="wikitable"
