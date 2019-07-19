@@ -56,7 +56,7 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/vector3.js vector3
 |-
 |''vector3''.'''subtract''' ( [[Vector3 class| Vector3]] ''otherV3'' )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
-| Subtracts''otherV3'' from ''vector3''.
+| Subtracts ''otherV3'' from ''vector3''.
 
 |-
 |''vector3''.'''scale''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''s'' )
@@ -87,19 +87,16 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/vector3.js vector3
 !Type
 !Description
 |-
-|''color''.'''r'''
+|''vector3''.'''x'''
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
-|Red component (between 0 and 1).
+| X component.
 |-
-|''color''.'''g'''
+|''vector3''.'''y'''
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
-|Green component (between 0 and 1).
+| Y component.
 |-
-|''color''.'''b'''
+|''vector3''.'''z'''
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
-|Blue component (between 0 and 1).
-|-
-|''color''.'''a'''
-|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
-|Alpha component (between 0 and 1).
+| Z component.
+
 |}
