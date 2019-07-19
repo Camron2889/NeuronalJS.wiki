@@ -8,7 +8,7 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/color.js color.js]
 !Description
 |-
 |'''neuronal.Color''' ( &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''r'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''g'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''b'', &#91[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''a''&#93; &#93; &#93; &#93; )
-|Defaults: ''r''=''g''=''b''=0, ''a''=1. ''r'', ''g'', ''b'', and ''a'' must be between 0 and 1. 
+|Defaults: ''r''=0, ''g''=0, ''b''=0, ''a''=1. ''r'', ''g'', ''b'', and ''a'' must be between 0 and 1. 
 |}
 
 ===Methods===
