@@ -53,6 +53,31 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/vector3.js vector3
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
 | Adds ''otherV3'' to ''vector3''.
 
+|-
+|''vector3''.'''subtract''' ( [[Vector3 class| Vector3]] ''otherV3'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Subtracts''otherV3'' from ''vector3''.
+
+|-
+|''vector3''.'''scale''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''s'' )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Scales/multiplies ''vector3'' by ''s''.
+
+|-
+|''vector3''.'''normalize''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
+| Scales ''vector3'' to have a magnitude of 1.
+
+|-
+|''vector3''.'''getMagnitude''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''magnitude''
+| Returns the magnitude (distance from origin) of ''vector3''.
+
+|-
+|''vector3''.'''getUnitVector''' ( )
+|[[Vector3 class| Vector3]] ''magnitude''
+| Returns a normalized copy of ''vector3''.
+
 |}
 
 ===Properties===
