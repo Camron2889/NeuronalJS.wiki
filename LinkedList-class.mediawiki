@@ -7,8 +7,8 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/linkedlist.js link
 !
 !Description
 |-
-|'''neuronal.Vector3''' ( &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''x'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''y'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''z''&#93; &#93; &#93; )
-|Defaults: ''x''=0, ''y''=0, ''z''=0
+|'''neuronal.LinkedList''' ( )
+| N/A
 |}
 
 ===Methods===
