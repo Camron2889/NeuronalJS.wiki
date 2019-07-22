@@ -1,6 +1,5 @@
 An object that calculates solutions to the FitzHugh-Nagumo algorithm on a matrix.
 
-
 Source: [https://github.com/Camron2889/NeuronalJS/blob/master/fhn-matrix.js fhn-matrix.js]
 
 ===Constructor===
