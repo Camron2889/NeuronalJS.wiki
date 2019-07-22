@@ -24,7 +24,7 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/vector3.js vector3
 
 |-
 |''vector3''.'''clone''' ( )
-| [[Vector3 class| Vector3]] ''copy''
+| [[Vector3|Vector3]] ''copy''
 |Clones ''vector3''.
 
 |-
@@ -48,12 +48,12 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/vector3.js vector3
 | Rotates ''vector3'' by ''t'' radians along the Z axis.
 
 |-
-|''vector3''.'''add''' ( [[Vector3 class| Vector3]] ''otherV3'' )
+|''vector3''.'''add''' ( [[Vector3|Vector3]] ''otherV3'' )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
 | Adds ''otherV3'' to ''vector3''.
 
 |-
-|''vector3''.'''subtract''' ( [[Vector3 class| Vector3]] ''otherV3'' )
+|''vector3''.'''subtract''' ( [[Vector3|Vector3]] ''otherV3'' )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''this'' (Chainable)
 | Subtracts ''otherV3'' from ''vector3''.
 
@@ -74,7 +74,7 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/vector3.js vector3
 
 |-
 |''vector3''.'''getUnitVector''' ( )
-|[[Vector3 class| Vector3]] ''magnitude''
+|[[Vector3|Vector3]] ''magnitude''
 | Returns a normalized copy of ''vector3''.
 
 |}
