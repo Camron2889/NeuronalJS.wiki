@@ -1,0 +1,63 @@
+An object that calculates solutions to the FitzHugh-Nagumo algorithm on a matrix.
+
+Source: [https://github.com/Camron2889/NeuronalJS/blob/master/fhn-matrix.js fhn-matrix.js]
+
+===Constructor===
+{| class="wikitable"
+!
+!Description
+|-
+|'''neuronal.FhnMatrix''' ( &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''rows'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''columns'' &#93; &#93; )
+|Defaults: ''rows''=1, ''columns''=1.
+|}
+
+===Methods===
+{| class="wikitable"
+!
+!Returns
+!Description
+
+|-
+|''fhnMatrix''.'''restoreDefaults''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
+|Sets all properties to their default values.
+
+|-
+|''fhnMatrix''.'''reset''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
+|Resets the calculations.
+
+|-
+|''fhnMatrix''.'''calculate''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
+| Time step. Runs one iteration of the FitzHugh-Nagumo algorithm for each matrix entry.
+
+|-
+|''fhnMatrix''.'''dissipate''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
+| Spatial step. Blends the solutions together to achieve dissipation.
+
+|}
+
+===Properties===
+
+{| class="wikitable"
+!
+!Type
+!Description
+|-
+|''fhnMatrix''.'''solutions'''
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array Array]
+|The "matrix" part of ''fhnMatrix''.
+
+|-
+|''fhnMatrix''.'''size'''.'''x'''
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
+| Number of columns.
+
+|-
+|''fhnMatrix''.'''size'''.'''y'''
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number]
+| Number of rows.
+
+|}
