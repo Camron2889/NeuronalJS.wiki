@@ -47,6 +47,11 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/fhn-graph.js fhn-g
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''edge''
 |Connects ''vertex1'' and ''vertex2''. ''weight'' defaults to 1.
 
+|-
+|''fhnGraph''.'''newDirectedEdge''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''vertex1'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''vertex2'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''weight''&#93; )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''edge''
+|Makes a one-way connection from ''vertex1'' to ''vertex2''. ''weight'' defaults to 1.
+
 |}
 
 ===Properties===
