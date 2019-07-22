@@ -7,8 +7,8 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/fhn-matrix.js fhn-
 !
 !Description
 |-
-|'''neuronal.FhnMatrix''' ( &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''rows'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''columns'' &#93; &#93; )
-|Defaults: ''rows''=1, ''columns''=1.
+|'''neuronal.FhnMatrix''' ( )
+| N/A
 |}
 
 ===Methods===
