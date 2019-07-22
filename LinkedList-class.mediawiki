@@ -35,7 +35,7 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/linkedlist.js link
 |-
 |''linkedList''.'''push''' ( &#91;Any&nbsp;type&#93; ''entry'' )
 |[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined undefined]
-|Iterates to the end of ''linkedList'' and returns the final entry.
+|Adds ''entry'' to the start of ''linkedList''.
 
 |-
 |''linkedList''.'''popBack''' ( )
@@ -47,6 +47,10 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/linkedlist.js link
 |&#91;Any&nbsp;type&#93;
 |Removes and returns the entry currently being pointed to by the iterator.
 
+|-
+|''linkedList''.'''find''' ( &#91;Any&nbsp;type&#93; ''entry''&nbsp;)
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean Boolean]
+|Searches for ''entry''. If found, true is returned and the iterator will be at the location of ''entry''. If not found, false is returned.
 
 |}
 
