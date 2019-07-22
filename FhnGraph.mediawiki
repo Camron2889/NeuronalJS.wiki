@@ -39,12 +39,12 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/fhn-graph.js fhn-g
 
 |-
 |''fhnGraph''.'''newVertex''' ( &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''x'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''y'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''z''&#93; &#93; &#93; )
-|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''vertex''
 |Creates an FHN node. Defaults: ''x''=0, ''y''=0, ''z''=0.
 
 |-
 |''fhnGraph''.'''newEdge''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''vertex1'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''vertex2'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''weight''&#93; )
-|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''edge''
 |Connects ''vertex1'' and ''vertex2''. ''weight'' defaults to 1.
 
 |}
