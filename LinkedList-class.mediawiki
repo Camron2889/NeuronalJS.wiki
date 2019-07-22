@@ -49,8 +49,13 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/linkedlist.js link
 
 |-
 |''linkedList''.'''find''' ( &#91;Any&nbsp;type&#93; ''entry''&nbsp;)
-|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean Boolean]
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean Boolean] ''found''
 |Searches for ''entry''. If found, true is returned and the iterator will be at the location of ''entry''. If not found, false is returned.
+
+|-
+|''linkedList''.'''toArray''' ( )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array Array] ''array''
+| Copies the contents of ''linkedList'' into a new array.
 
 |}
 
