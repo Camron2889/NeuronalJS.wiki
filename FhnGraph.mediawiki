@@ -90,9 +90,20 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/fhn-graph.js fhn-g
 !
 !Type
 !Description
+
 |-
-|''fhnMatrix''.'''solutions'''
-|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array Array]
-|The "matrix" part of ''fhnMatrix''.
+|''fhnMatrix''.'''vertexList'''
+|[[LinkedList|LinkedList]]
+|List of vertices.
+
+|-
+|''fhnMatrix''.'''edgeList'''
+|[[LinkedList|LinkedList]]
+|List of edges.
+
+|-
+|''fhnMatrix''.'''directedEdgeList'''
+|[[LinkedList|LinkedList]]
+|List of directed edges.
 
 |}
