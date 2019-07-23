@@ -73,9 +73,14 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/fhn-graph.js fhn-g
 |Creates a polygonal approximation of a circle at (''centerX'', ''centerY'') with a radius of ''radius'' and a side-length of ''targetDist''.
 
 |-
-|''fhnGraph''.'''createLineBetween''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''vertex1'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''vertex2'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''targetDist'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean Boolean] ''directed'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''angleOffset''&#93; )
-|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''firstVertex''
-|Creates a polygonal approximation of a circle at (''centerX'', ''centerY'') with a radius of ''radius'' and a side-length of ''targetDist''.
+|''fhnGraph''.'''createLineBetween''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''vertex1'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object Object] ''vertex2'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''targetDist'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean Boolean] ''directed''&#93; )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined <code>undefined</code>]
+|Joins ''vertex1'' and ''vertex2'' in a line. ''targetDist'' is the length of the discrete line segments.
+
+|-
+|''fhnGraph''.'''createLine''' ( [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''x1'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''y1'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''x2'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''y2'', [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number Number] ''targetDist'', &#91;[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean Boolean] ''directed''&#93; )
+|[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array Array] ''endVertices''
+|Creates a line between the points (''x1'', ''y1'') and (''x2'', ''y2''). ''targetDist'' is the length of the discrete line segments.
 
 |}
 
