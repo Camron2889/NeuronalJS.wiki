@@ -92,17 +92,17 @@ Source: [https://github.com/Camron2889/NeuronalJS/blob/master/fhn-graph.js fhn-g
 !Description
 
 |-
-|''fhnMatrix''.'''vertexList'''
+|''fhnGraph''.'''vertexList'''
 |[[LinkedList|LinkedList]]
 |List of vertices.
 
 |-
-|''fhnMatrix''.'''edgeList'''
+|''fhnGraph''.'''edgeList'''
 |[[LinkedList|LinkedList]]
 |List of edges.
 
 |-
-|''fhnMatrix''.'''directedEdgeList'''
+|''fhnGraph''.'''directedEdgeList'''
 |[[LinkedList|LinkedList]]
 |List of directed edges.
 
